@@ -1,0 +1,17 @@
+# Gradle and Android Studio
+.gradle/
+.kotlin/
+**/build/
+local.properties
+.idea/
+*.iml
+
+# Local builds and signing material
+*.apk
+*.aab
+*.jks
+*.keystore
+keystore.properties
+adbkey*
+.env
+.env.*
